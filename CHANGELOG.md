@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.1](https://github.com/cam1se/stack-stat/compare/v1.2.0...v1.2.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** bump the stack-stat-prod group with 2 updates ([6e44c65](https://github.com/cam1se/stack-stat/commit/6e44c65f34a1cf4c7374e7900c6085104abbb18a))
+* **deps:** bump the stack-stat-prod group with 4 updates ([a381f49](https://github.com/cam1se/stack-stat/commit/a381f49c004c1ee748e70f9b93ab0db20c32e4f7))
+
 ## [1.2.0](https://github.com/cam1se/stack-stat/compare/v1.1.0...v1.2.0) (2026-11-27)
 
 
